@@ -1,0 +1,130 @@
+** sch_path: /home/claude/soc/adc/xschem/adc_core.sch
+.subckt adc_core VIN VREF VCM SAMP COMP_CLK CM0 CM1 CM2 CM3 CM4 CM5 CM6 PG0 PG1 PG2 PG3 PG4 PG5 PG6 NG0 NG1 NG2 NG3 NG4 NG5 NG6
++ COMP_P COMP_N VDD VSS
+*.iopin VIN
+*.iopin VREF
+*.iopin VCM
+*.ipin SAMP
+*.ipin CM0
+*.ipin CM1
+*.ipin CM2
+*.ipin CM3
+*.ipin CM4
+*.ipin CM5
+*.ipin CM6
+*.ipin PG0
+*.ipin PG1
+*.ipin PG2
+*.ipin PG3
+*.ipin PG4
+*.ipin PG5
+*.ipin PG6
+*.ipin NG0
+*.ipin NG1
+*.ipin NG2
+*.ipin NG3
+*.ipin NG4
+*.ipin NG5
+*.ipin NG6
+*.ipin COMP_CLK
+*.opin COMP_P
+*.opin COMP_N
+*.iopin VDD
+*.iopin VSS
+XSW0 CM0 PG0 NG0 VCM VREF BP0 VDD VSS bpsw
+XC0 X BP0 cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=1
+XSW1 CM1 PG1 NG1 VCM VREF BP1 VDD VSS bpsw
+XC1 X BP1 cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=2
+XSW2 CM2 PG2 NG2 VCM VREF BP2 VDD VSS bpsw
+XC2 X BP2 cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=4
+XSW3 CM3 PG3 NG3 VCM VREF BP3 VDD VSS bpsw
+XC3 X BP3 cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=8
+XSW4 CM4 PG4 NG4 VCM VREF BP4 VDD VSS bpsw
+XC4 X BP4 cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=16
+XSW5 CM5 PG5 NG5 VCM VREF BP5 VDD VSS bpsw
+XC5 X BP5 cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=32
+XSW6 CM6 PG6 NG6 VCM VREF BP6 VDD VSS bpsw
+XC6 X BP6 cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=64
+XCD X VCM cap_mim_2f0_m4m5_noshield c_width=5e-6 c_length=5e-6 m=1
+XMSN X SAMP VIN VSS nfet_06v0 L=0.7u W=4u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XMSP X SAMPN VIN VDD pfet_06v0 L=0.7u W=8u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XMSIP SAMPN SAMP VDD VDD pfet_06v0 L=0.7u W=2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XMSIN SAMPN SAMP VSS VSS nfet_06v0 L=0.7u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XCMP X VCM COMP_CLK COMP_P COMP_N VDD VSS sa_comp
+.ends
+
+* expanding   symbol:  bpsw.sym # of pins=8
+** sym_path: /home/claude/soc/adc/xschem/bpsw.sym
+** sch_path: /home/claude/soc/adc/xschem/bpsw.sch
+.subckt bpsw CM PG NG VCM VREF BP VDD VSS
+*.ipin CM
+*.ipin PG
+*.ipin NG
+*.iopin VCM
+*.iopin VREF
+*.iopin BP
+*.iopin VDD
+*.iopin VSS
+XMTN BP CM VCM VSS nfet_06v0 L=0.7u W=2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XMTP BP CMN VCM VDD pfet_06v0 L=0.7u W=4u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XMIP CMN CM VDD VDD pfet_06v0 L=0.7u W=2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XMIN CMN CM VSS VSS nfet_06v0 L=0.7u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XMP BP PG VREF VDD pfet_06v0 L=0.7u W=8u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XMN BP NG VSS VSS nfet_06v0 L=0.7u W=4u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+.ends
+
+
+* expanding   symbol:  sa_comp.sym # of pins=7
+** sym_path: /home/claude/soc/adc/xschem/sa_comp.sym
+** sch_path: /home/claude/soc/adc/xschem/sa_comp.sch
+.subckt sa_comp INP INN CLK COMP_P COMP_N VDD VSS
+*.ipin INP
+*.ipin INN
+*.ipin CLK
+*.opin COMP_P
+*.opin COMP_N
+*.iopin VDD
+*.iopin VSS
+XM0 tail CLK VSS VSS nfet_06v0 L=0.7u W=4u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XM1 dip INP tail VSS nfet_06v0 L=0.7u W=4u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XM2 din INN tail VSS nfet_06v0 L=0.7u W=4u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XM3 outn outp dip VSS nfet_06v0 L=0.7u W=2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XM4 outp outn din VSS nfet_06v0 L=0.7u W=2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XM5 outn outp VDD VDD pfet_06v0 L=0.7u W=2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XM6 outp outn VDD VDD pfet_06v0 L=0.7u W=2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XM7 outn CLK VDD VDD pfet_06v0 L=0.7u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XM8 outp CLK VDD VDD pfet_06v0 L=0.7u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XM9 dip CLK VDD VDD pfet_06v0 L=0.7u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XM10 din CLK VDD VDD pfet_06v0 L=0.7u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XM11 COMP_P outn VDD VDD pfet_06v0 L=0.7u W=2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XM12 COMP_P outn VSS VSS nfet_06v0 L=0.7u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XM13 COMP_N outp VDD VDD pfet_06v0 L=0.7u W=2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+XM14 COMP_N outp VSS VSS nfet_06v0 L=0.7u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=1
+.ends
+
+.end

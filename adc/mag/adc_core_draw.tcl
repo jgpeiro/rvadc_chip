@@ -1,0 +1,596 @@
+proc p {layer x1 y1 x2 y2} { box values ${x1}um ${y1}um ${x2}um ${y2}um; paint $layer }
+load adc_core -force
+snap internal
+box values 0.000um 0um 0.000um 0um
+getcell bpsw child 0 0
+identify XSW0
+box values 23.600um 0um 23.600um 0um
+getcell bpsw child 0 0
+identify XSW1
+box values 47.200um 0um 47.200um 0um
+getcell bpsw child 0 0
+identify XSW2
+box values 70.800um 0um 70.800um 0um
+getcell bpsw child 0 0
+identify XSW3
+box values 94.400um 0um 94.400um 0um
+getcell bpsw child 0 0
+identify XSW4
+box values 118.000um 0um 118.000um 0um
+getcell bpsw child 0 0
+identify XSW5
+box values 141.600um 0um 141.600um 0um
+getcell bpsw child 0 0
+identify XSW6
+box values 165.200um 0um 165.200um 0um
+getcell topsw child 0 0
+identify XTS
+box values 183.200um 0um 183.200um 0um
+getcell sa_comp child 0 0
+identify XCMP
+p nwell -1.000 9.000 232.500 17.200
+p metal2 0.500 -16.000 1.300 -8.700
+p metal2 19.150 -16.000 19.950 -8.700
+p metal2 22.200 -16.000 23.000 -8.700
+p metal2 24.100 -16.000 24.900 -8.700
+p metal2 42.750 -16.000 43.550 -8.700
+p metal2 45.800 -16.000 46.600 -8.700
+p metal2 47.700 -16.000 48.500 -8.700
+p metal2 66.350 -16.000 67.150 -8.700
+p metal2 69.400 -16.000 70.200 -8.700
+p metal2 71.300 -16.000 72.100 -8.700
+p metal2 89.950 -16.000 90.750 -8.700
+p metal2 93.000 -16.000 93.800 -8.700
+p metal2 94.900 -16.000 95.700 -8.700
+p metal2 113.550 -16.000 114.350 -8.700
+p metal2 116.600 -16.000 117.400 -8.700
+p metal2 118.500 -16.000 119.300 -8.700
+p metal2 137.150 -16.000 137.950 -8.700
+p metal2 140.200 -16.000 141.000 -8.700
+p metal2 142.100 -16.000 142.900 -8.700
+p metal2 160.750 -16.000 161.550 -8.700
+p metal2 163.800 -16.000 164.600 -8.700
+p metal2 171.000 -16.000 171.800 -7.500
+p metal2 181.500 -16.000 182.300 -7.500
+p metal2 189.000 -16.000 189.800 -13.500
+p metal2 219.000 -16.000 219.800 -13.500
+p metal2 225.000 -16.000 225.800 -13.500
+p metal4 3.400 40.400 9.600 46.600
+p mimcap 4.000 41.000 9.000 46.000
+p mimcc 4.600 41.600 8.400 45.400
+p metal4 11.000 40.400 17.200 46.600
+p mimcap 11.600 41.000 16.600 46.000
+p mimcc 12.200 41.600 16.000 45.400
+p metal4 18.600 40.400 24.800 52.200
+p mimcap 19.200 41.000 24.200 46.000
+p mimcc 19.800 41.600 23.600 45.400
+p mimcap 19.200 46.600 24.200 51.600
+p mimcc 19.800 47.200 23.600 51.000
+p metal4 26.200 40.400 32.400 63.400
+p mimcap 26.800 41.000 31.800 46.000
+p mimcc 27.400 41.600 31.200 45.400
+p mimcap 26.800 46.600 31.800 51.600
+p mimcc 27.400 47.200 31.200 51.000
+p mimcap 26.800 52.200 31.800 57.200
+p mimcc 27.400 52.800 31.200 56.600
+p mimcap 26.800 57.800 31.800 62.800
+p mimcc 27.400 58.400 31.200 62.200
+p metal4 33.800 40.400 40.000 85.800
+p mimcap 34.400 41.000 39.400 46.000
+p mimcc 35.000 41.600 38.800 45.400
+p mimcap 34.400 46.600 39.400 51.600
+p mimcc 35.000 47.200 38.800 51.000
+p mimcap 34.400 52.200 39.400 57.200
+p mimcc 35.000 52.800 38.800 56.600
+p mimcap 34.400 57.800 39.400 62.800
+p mimcc 35.000 58.400 38.800 62.200
+p mimcap 34.400 63.400 39.400 68.400
+p mimcc 35.000 64.000 38.800 67.800
+p mimcap 34.400 69.000 39.400 74.000
+p mimcc 35.000 69.600 38.800 73.400
+p mimcap 34.400 74.600 39.400 79.600
+p mimcc 35.000 75.200 38.800 79.000
+p mimcap 34.400 80.200 39.400 85.200
+p mimcc 35.000 80.800 38.800 84.600
+p metal4 41.400 40.400 53.200 85.800
+p mimcap 42.000 41.000 47.000 46.000
+p mimcc 42.600 41.600 46.400 45.400
+p mimcap 42.000 46.600 47.000 51.600
+p mimcc 42.600 47.200 46.400 51.000
+p mimcap 42.000 52.200 47.000 57.200
+p mimcc 42.600 52.800 46.400 56.600
+p mimcap 42.000 57.800 47.000 62.800
+p mimcc 42.600 58.400 46.400 62.200
+p mimcap 42.000 63.400 47.000 68.400
+p mimcc 42.600 64.000 46.400 67.800
+p mimcap 42.000 69.000 47.000 74.000
+p mimcc 42.600 69.600 46.400 73.400
+p mimcap 42.000 74.600 47.000 79.600
+p mimcc 42.600 75.200 46.400 79.000
+p mimcap 42.000 80.200 47.000 85.200
+p mimcc 42.600 80.800 46.400 84.600
+p mimcap 47.600 41.000 52.600 46.000
+p mimcc 48.200 41.600 52.000 45.400
+p mimcap 47.600 46.600 52.600 51.600
+p mimcc 48.200 47.200 52.000 51.000
+p mimcap 47.600 52.200 52.600 57.200
+p mimcc 48.200 52.800 52.000 56.600
+p mimcap 47.600 57.800 52.600 62.800
+p mimcc 48.200 58.400 52.000 62.200
+p mimcap 47.600 63.400 52.600 68.400
+p mimcc 48.200 64.000 52.000 67.800
+p mimcap 47.600 69.000 52.600 74.000
+p mimcc 48.200 69.600 52.000 73.400
+p mimcap 47.600 74.600 52.600 79.600
+p mimcc 48.200 75.200 52.000 79.000
+p mimcap 47.600 80.200 52.600 85.200
+p mimcc 48.200 80.800 52.000 84.600
+p metal4 54.600 40.400 77.600 85.800
+p mimcap 55.200 41.000 60.200 46.000
+p mimcc 55.800 41.600 59.600 45.400
+p mimcap 55.200 46.600 60.200 51.600
+p mimcc 55.800 47.200 59.600 51.000
+p mimcap 55.200 52.200 60.200 57.200
+p mimcc 55.800 52.800 59.600 56.600
+p mimcap 55.200 57.800 60.200 62.800
+p mimcc 55.800 58.400 59.600 62.200
+p mimcap 55.200 63.400 60.200 68.400
+p mimcc 55.800 64.000 59.600 67.800
+p mimcap 55.200 69.000 60.200 74.000
+p mimcc 55.800 69.600 59.600 73.400
+p mimcap 55.200 74.600 60.200 79.600
+p mimcc 55.800 75.200 59.600 79.000
+p mimcap 55.200 80.200 60.200 85.200
+p mimcc 55.800 80.800 59.600 84.600
+p mimcap 60.800 41.000 65.800 46.000
+p mimcc 61.400 41.600 65.200 45.400
+p mimcap 60.800 46.600 65.800 51.600
+p mimcc 61.400 47.200 65.200 51.000
+p mimcap 60.800 52.200 65.800 57.200
+p mimcc 61.400 52.800 65.200 56.600
+p mimcap 60.800 57.800 65.800 62.800
+p mimcc 61.400 58.400 65.200 62.200
+p mimcap 60.800 63.400 65.800 68.400
+p mimcc 61.400 64.000 65.200 67.800
+p mimcap 60.800 69.000 65.800 74.000
+p mimcc 61.400 69.600 65.200 73.400
+p mimcap 60.800 74.600 65.800 79.600
+p mimcc 61.400 75.200 65.200 79.000
+p mimcap 60.800 80.200 65.800 85.200
+p mimcc 61.400 80.800 65.200 84.600
+p mimcap 66.400 41.000 71.400 46.000
+p mimcc 67.000 41.600 70.800 45.400
+p mimcap 66.400 46.600 71.400 51.600
+p mimcc 67.000 47.200 70.800 51.000
+p mimcap 66.400 52.200 71.400 57.200
+p mimcc 67.000 52.800 70.800 56.600
+p mimcap 66.400 57.800 71.400 62.800
+p mimcc 67.000 58.400 70.800 62.200
+p mimcap 66.400 63.400 71.400 68.400
+p mimcc 67.000 64.000 70.800 67.800
+p mimcap 66.400 69.000 71.400 74.000
+p mimcc 67.000 69.600 70.800 73.400
+p mimcap 66.400 74.600 71.400 79.600
+p mimcc 67.000 75.200 70.800 79.000
+p mimcap 66.400 80.200 71.400 85.200
+p mimcc 67.000 80.800 70.800 84.600
+p mimcap 72.000 41.000 77.000 46.000
+p mimcc 72.600 41.600 76.400 45.400
+p mimcap 72.000 46.600 77.000 51.600
+p mimcc 72.600 47.200 76.400 51.000
+p mimcap 72.000 52.200 77.000 57.200
+p mimcc 72.600 52.800 76.400 56.600
+p mimcap 72.000 57.800 77.000 62.800
+p mimcc 72.600 58.400 76.400 62.200
+p mimcap 72.000 63.400 77.000 68.400
+p mimcc 72.600 64.000 76.400 67.800
+p mimcap 72.000 69.000 77.000 74.000
+p mimcc 72.600 69.600 76.400 73.400
+p mimcap 72.000 74.600 77.000 79.600
+p mimcc 72.600 75.200 76.400 79.000
+p mimcap 72.000 80.200 77.000 85.200
+p mimcc 72.600 80.800 76.400 84.600
+p metal4 79.000 40.400 124.400 85.800
+p mimcap 79.600 41.000 84.600 46.000
+p mimcc 80.200 41.600 84.000 45.400
+p mimcap 79.600 46.600 84.600 51.600
+p mimcc 80.200 47.200 84.000 51.000
+p mimcap 79.600 52.200 84.600 57.200
+p mimcc 80.200 52.800 84.000 56.600
+p mimcap 79.600 57.800 84.600 62.800
+p mimcc 80.200 58.400 84.000 62.200
+p mimcap 79.600 63.400 84.600 68.400
+p mimcc 80.200 64.000 84.000 67.800
+p mimcap 79.600 69.000 84.600 74.000
+p mimcc 80.200 69.600 84.000 73.400
+p mimcap 79.600 74.600 84.600 79.600
+p mimcc 80.200 75.200 84.000 79.000
+p mimcap 79.600 80.200 84.600 85.200
+p mimcc 80.200 80.800 84.000 84.600
+p mimcap 85.200 41.000 90.200 46.000
+p mimcc 85.800 41.600 89.600 45.400
+p mimcap 85.200 46.600 90.200 51.600
+p mimcc 85.800 47.200 89.600 51.000
+p mimcap 85.200 52.200 90.200 57.200
+p mimcc 85.800 52.800 89.600 56.600
+p mimcap 85.200 57.800 90.200 62.800
+p mimcc 85.800 58.400 89.600 62.200
+p mimcap 85.200 63.400 90.200 68.400
+p mimcc 85.800 64.000 89.600 67.800
+p mimcap 85.200 69.000 90.200 74.000
+p mimcc 85.800 69.600 89.600 73.400
+p mimcap 85.200 74.600 90.200 79.600
+p mimcc 85.800 75.200 89.600 79.000
+p mimcap 85.200 80.200 90.200 85.200
+p mimcc 85.800 80.800 89.600 84.600
+p mimcap 90.800 41.000 95.800 46.000
+p mimcc 91.400 41.600 95.200 45.400
+p mimcap 90.800 46.600 95.800 51.600
+p mimcc 91.400 47.200 95.200 51.000
+p mimcap 90.800 52.200 95.800 57.200
+p mimcc 91.400 52.800 95.200 56.600
+p mimcap 90.800 57.800 95.800 62.800
+p mimcc 91.400 58.400 95.200 62.200
+p mimcap 90.800 63.400 95.800 68.400
+p mimcc 91.400 64.000 95.200 67.800
+p mimcap 90.800 69.000 95.800 74.000
+p mimcc 91.400 69.600 95.200 73.400
+p mimcap 90.800 74.600 95.800 79.600
+p mimcc 91.400 75.200 95.200 79.000
+p mimcap 90.800 80.200 95.800 85.200
+p mimcc 91.400 80.800 95.200 84.600
+p mimcap 96.400 41.000 101.400 46.000
+p mimcc 97.000 41.600 100.800 45.400
+p mimcap 96.400 46.600 101.400 51.600
+p mimcc 97.000 47.200 100.800 51.000
+p mimcap 96.400 52.200 101.400 57.200
+p mimcc 97.000 52.800 100.800 56.600
+p mimcap 96.400 57.800 101.400 62.800
+p mimcc 97.000 58.400 100.800 62.200
+p mimcap 96.400 63.400 101.400 68.400
+p mimcc 97.000 64.000 100.800 67.800
+p mimcap 96.400 69.000 101.400 74.000
+p mimcc 97.000 69.600 100.800 73.400
+p mimcap 96.400 74.600 101.400 79.600
+p mimcc 97.000 75.200 100.800 79.000
+p mimcap 96.400 80.200 101.400 85.200
+p mimcc 97.000 80.800 100.800 84.600
+p mimcap 102.000 41.000 107.000 46.000
+p mimcc 102.600 41.600 106.400 45.400
+p mimcap 102.000 46.600 107.000 51.600
+p mimcc 102.600 47.200 106.400 51.000
+p mimcap 102.000 52.200 107.000 57.200
+p mimcc 102.600 52.800 106.400 56.600
+p mimcap 102.000 57.800 107.000 62.800
+p mimcc 102.600 58.400 106.400 62.200
+p mimcap 102.000 63.400 107.000 68.400
+p mimcc 102.600 64.000 106.400 67.800
+p mimcap 102.000 69.000 107.000 74.000
+p mimcc 102.600 69.600 106.400 73.400
+p mimcap 102.000 74.600 107.000 79.600
+p mimcc 102.600 75.200 106.400 79.000
+p mimcap 102.000 80.200 107.000 85.200
+p mimcc 102.600 80.800 106.400 84.600
+p mimcap 107.600 41.000 112.600 46.000
+p mimcc 108.200 41.600 112.000 45.400
+p mimcap 107.600 46.600 112.600 51.600
+p mimcc 108.200 47.200 112.000 51.000
+p mimcap 107.600 52.200 112.600 57.200
+p mimcc 108.200 52.800 112.000 56.600
+p mimcap 107.600 57.800 112.600 62.800
+p mimcc 108.200 58.400 112.000 62.200
+p mimcap 107.600 63.400 112.600 68.400
+p mimcc 108.200 64.000 112.000 67.800
+p mimcap 107.600 69.000 112.600 74.000
+p mimcc 108.200 69.600 112.000 73.400
+p mimcap 107.600 74.600 112.600 79.600
+p mimcc 108.200 75.200 112.000 79.000
+p mimcap 107.600 80.200 112.600 85.200
+p mimcc 108.200 80.800 112.000 84.600
+p mimcap 113.200 41.000 118.200 46.000
+p mimcc 113.800 41.600 117.600 45.400
+p mimcap 113.200 46.600 118.200 51.600
+p mimcc 113.800 47.200 117.600 51.000
+p mimcap 113.200 52.200 118.200 57.200
+p mimcc 113.800 52.800 117.600 56.600
+p mimcap 113.200 57.800 118.200 62.800
+p mimcc 113.800 58.400 117.600 62.200
+p mimcap 113.200 63.400 118.200 68.400
+p mimcc 113.800 64.000 117.600 67.800
+p mimcap 113.200 69.000 118.200 74.000
+p mimcc 113.800 69.600 117.600 73.400
+p mimcap 113.200 74.600 118.200 79.600
+p mimcc 113.800 75.200 117.600 79.000
+p mimcap 113.200 80.200 118.200 85.200
+p mimcc 113.800 80.800 117.600 84.600
+p mimcap 118.800 41.000 123.800 46.000
+p mimcc 119.400 41.600 123.200 45.400
+p mimcap 118.800 46.600 123.800 51.600
+p mimcc 119.400 47.200 123.200 51.000
+p mimcap 118.800 52.200 123.800 57.200
+p mimcc 119.400 52.800 123.200 56.600
+p mimcap 118.800 57.800 123.800 62.800
+p mimcc 119.400 58.400 123.200 62.200
+p mimcap 118.800 63.400 123.800 68.400
+p mimcc 119.400 64.000 123.200 67.800
+p mimcap 118.800 69.000 123.800 74.000
+p mimcc 119.400 69.600 123.200 73.400
+p mimcap 118.800 74.600 123.800 79.600
+p mimcc 119.400 75.200 123.200 79.000
+p mimcap 118.800 80.200 123.800 85.200
+p mimcc 119.400 80.800 123.200 84.600
+p metal5 4.000 41.000 123.800 85.200
+p metal2 14.200 25.200 15.000 27.000
+p metal2 14.200 26.600 15.000 27.400
+p metal3 14.200 26.600 15.000 27.400
+p via2 14.350 26.750 14.850 27.250
+p metal3 11.600 26.600 15.000 27.400
+p metal3 11.600 26.600 12.400 27.400
+p metal4 11.600 26.600 12.400 27.400
+p via3 11.750 26.750 12.250 27.250
+p metal4 11.000 26.600 13.000 40.400
+p metal2 37.800 25.200 38.600 28.300
+p metal2 37.800 27.900 38.600 28.700
+p metal3 37.800 27.900 38.600 28.700
+p via2 37.950 28.050 38.450 28.550
+p metal3 19.200 27.900 38.600 28.700
+p metal3 19.200 27.900 20.000 28.700
+p metal4 19.200 27.900 20.000 28.700
+p via3 19.350 28.050 19.850 28.550
+p metal4 18.600 27.900 20.600 40.400
+p metal2 61.400 25.200 62.200 29.600
+p metal2 61.400 29.200 62.200 30.000
+p metal3 61.400 29.200 62.200 30.000
+p via2 61.550 29.350 62.050 29.850
+p metal3 26.800 29.200 62.200 30.000
+p metal3 26.800 29.200 27.600 30.000
+p metal4 26.800 29.200 27.600 30.000
+p via3 26.950 29.350 27.450 29.850
+p metal4 26.200 29.200 28.200 40.400
+p metal2 85.000 25.200 85.800 30.900
+p metal2 85.000 30.500 85.800 31.300
+p metal3 85.000 30.500 85.800 31.300
+p via2 85.150 30.650 85.650 31.150
+p metal3 34.400 30.500 85.800 31.300
+p metal3 34.400 30.500 35.200 31.300
+p metal4 34.400 30.500 35.200 31.300
+p via3 34.550 30.650 35.050 31.150
+p metal4 33.800 30.500 35.800 40.400
+p metal2 108.600 25.200 109.400 32.200
+p metal2 108.600 31.800 109.400 32.600
+p metal3 108.600 31.800 109.400 32.600
+p via2 108.750 31.950 109.250 32.450
+p metal3 42.000 31.800 109.400 32.600
+p metal3 42.000 31.800 42.800 32.600
+p metal4 42.000 31.800 42.800 32.600
+p via3 42.150 31.950 42.650 32.450
+p metal4 41.400 31.800 43.400 40.400
+p metal2 132.200 25.200 133.000 33.500
+p metal2 132.200 33.100 133.000 33.900
+p metal3 132.200 33.100 133.000 33.900
+p via2 132.350 33.250 132.850 33.750
+p metal3 55.200 33.100 133.000 33.900
+p metal3 55.200 33.100 56.000 33.900
+p metal4 55.200 33.100 56.000 33.900
+p via3 55.350 33.250 55.850 33.750
+p metal4 54.600 33.100 56.600 40.400
+p metal2 155.800 25.200 156.600 34.800
+p metal2 155.800 34.400 156.600 35.200
+p metal3 155.800 34.400 156.600 35.200
+p via2 155.950 34.550 156.450 35.050
+p metal3 79.600 34.400 156.600 35.200
+p metal3 79.600 34.400 80.400 35.200
+p metal4 79.600 34.400 80.400 35.200
+p via3 79.750 34.550 80.250 35.050
+p metal4 79.000 34.400 81.000 40.400
+p metal4 3.400 37.000 5.400 40.400
+p metal4 -4.000 36.200 5.400 37.800
+p metal4 -4.000 -1.800 -2.400 37.800
+p metal3 -3.600 -1.800 -2.800 -1.000
+p metal4 -3.600 -1.800 -2.800 -1.000
+p via3 -3.450 -1.650 -2.950 -1.150
+p metal3 -3.600 -1.800 0.500 -1.000
+p metal5 122.800 43.000 126.900 45.000
+p metal4 125.700 43.400 126.900 44.600
+p metal5 125.700 43.400 126.900 44.600
+p via4 126.000 43.700 126.600 44.300
+p metal4 125.700 35.600 126.900 44.600
+p metal3 125.900 35.600 126.700 36.400
+p metal4 125.900 35.600 126.700 36.400
+p via3 126.050 35.750 126.550 36.250
+p metal3 125.900 35.600 233.900 36.400
+p metal2 180.300 35.600 181.100 36.400
+p metal3 180.300 35.600 181.100 36.400
+p via2 180.450 35.750 180.950 36.250
+p metal2 180.300 24.000 181.100 36.000
+p metal3 233.100 35.600 233.900 36.400
+p metal4 233.100 35.600 233.900 36.400
+p via3 233.250 35.750 233.750 36.250
+p metal4 233.000 -14.400 234.000 36.000
+p metal3 233.100 -14.800 233.900 -14.000
+p metal4 233.100 -14.800 233.900 -14.000
+p via3 233.250 -14.650 233.750 -14.150
+p metal3 193.550 -14.800 233.900 -14.000
+p metal2 193.550 -14.800 194.350 -14.000
+p metal3 193.550 -14.800 194.350 -14.000
+p via2 193.700 -14.650 194.200 -14.150
+p metal2 193.550 -14.400 194.350 -13.500
+p metal3 -4.000 -1.800 -3.000 -1.000
+p metal3 -4.000 17.500 0.500 18.300
+p metal1 -4.000 0.000 0.500 1.000
+p metal1 -4.000 15.500 0.500 16.500
+box values 0.500um -16.000um 1.300um -15.200um
+label CM0 FreeSans 0.4um 0 0 0 c metal2
+port make 1
+port class input
+port use signal
+box values 19.150um -16.000um 19.950um -15.200um
+label NG0 FreeSans 0.4um 0 0 0 c metal2
+port make 2
+port class input
+port use signal
+box values 22.200um -16.000um 23.000um -15.200um
+label PG0 FreeSans 0.4um 0 0 0 c metal2
+port make 3
+port class input
+port use signal
+box values 24.100um -16.000um 24.900um -15.200um
+label CM1 FreeSans 0.4um 0 0 0 c metal2
+port make 4
+port class input
+port use signal
+box values 42.750um -16.000um 43.550um -15.200um
+label NG1 FreeSans 0.4um 0 0 0 c metal2
+port make 5
+port class input
+port use signal
+box values 45.800um -16.000um 46.600um -15.200um
+label PG1 FreeSans 0.4um 0 0 0 c metal2
+port make 6
+port class input
+port use signal
+box values 47.700um -16.000um 48.500um -15.200um
+label CM2 FreeSans 0.4um 0 0 0 c metal2
+port make 7
+port class input
+port use signal
+box values 66.350um -16.000um 67.150um -15.200um
+label NG2 FreeSans 0.4um 0 0 0 c metal2
+port make 8
+port class input
+port use signal
+box values 69.400um -16.000um 70.200um -15.200um
+label PG2 FreeSans 0.4um 0 0 0 c metal2
+port make 9
+port class input
+port use signal
+box values 71.300um -16.000um 72.100um -15.200um
+label CM3 FreeSans 0.4um 0 0 0 c metal2
+port make 10
+port class input
+port use signal
+box values 89.950um -16.000um 90.750um -15.200um
+label NG3 FreeSans 0.4um 0 0 0 c metal2
+port make 11
+port class input
+port use signal
+box values 93.000um -16.000um 93.800um -15.200um
+label PG3 FreeSans 0.4um 0 0 0 c metal2
+port make 12
+port class input
+port use signal
+box values 94.900um -16.000um 95.700um -15.200um
+label CM4 FreeSans 0.4um 0 0 0 c metal2
+port make 13
+port class input
+port use signal
+box values 113.550um -16.000um 114.350um -15.200um
+label NG4 FreeSans 0.4um 0 0 0 c metal2
+port make 14
+port class input
+port use signal
+box values 116.600um -16.000um 117.400um -15.200um
+label PG4 FreeSans 0.4um 0 0 0 c metal2
+port make 15
+port class input
+port use signal
+box values 118.500um -16.000um 119.300um -15.200um
+label CM5 FreeSans 0.4um 0 0 0 c metal2
+port make 16
+port class input
+port use signal
+box values 137.150um -16.000um 137.950um -15.200um
+label NG5 FreeSans 0.4um 0 0 0 c metal2
+port make 17
+port class input
+port use signal
+box values 140.200um -16.000um 141.000um -15.200um
+label PG5 FreeSans 0.4um 0 0 0 c metal2
+port make 18
+port class input
+port use signal
+box values 142.100um -16.000um 142.900um -15.200um
+label CM6 FreeSans 0.4um 0 0 0 c metal2
+port make 19
+port class input
+port use signal
+box values 160.750um -16.000um 161.550um -15.200um
+label NG6 FreeSans 0.4um 0 0 0 c metal2
+port make 20
+port class input
+port use signal
+box values 163.800um -16.000um 164.600um -15.200um
+label PG6 FreeSans 0.4um 0 0 0 c metal2
+port make 21
+port class input
+port use signal
+box values 171.000um -16.000um 171.800um -15.200um
+label SAMP FreeSans 0.4um 0 0 0 c metal2
+port make 22
+port class input
+port use signal
+box values 181.500um -16.000um 182.300um -15.200um
+label VIN FreeSans 0.4um 0 0 0 c metal2
+port make 23
+port class inout
+port use signal
+box values 189.000um -16.000um 189.800um -15.200um
+label COMP_CLK FreeSans 0.4um 0 0 0 c metal2
+port make 24
+port class input
+port use signal
+box values 219.000um -16.000um 219.800um -15.200um
+label COMP_P FreeSans 0.4um 0 0 0 c metal2
+port make 25
+port class output
+port use signal
+box values 225.000um -16.000um 225.800um -15.200um
+label COMP_N FreeSans 0.4um 0 0 0 c metal2
+port make 26
+port class output
+port use signal
+box values -4.000um -1.800um -3.200um -1.000um
+label VCM FreeSans 0.4um 0 0 0 c metal3
+port make 27
+port class inout
+port use signal
+box values -4.000um 17.500um -3.200um 18.300um
+label VREF FreeSans 0.4um 0 0 0 c metal3
+port make 28
+port class inout
+port use signal
+box values -4.000um 0.000um -3.200um 1.000um
+label VSS FreeSans 0.4um 0 0 0 c metal1
+port make 29
+port class inout
+port use ground
+box values -4.000um 15.500um -3.200um 16.500um
+label VDD FreeSans 0.4um 0 0 0 c metal1
+port make 30
+port class inout
+port use power
+box values 10.000um 51.000um 11.000um 52.000um
+label X FreeSans 0.4um 0 0 0 c metal5
+box values 14.200um 26.600um 15.000um 27.400um
+label BP0 FreeSans 0.4um 0 0 0 c metal3
+box values 37.800um 27.900um 38.600um 28.700um
+label BP1 FreeSans 0.4um 0 0 0 c metal3
+box values 61.400um 29.200um 62.200um 30.000um
+label BP2 FreeSans 0.4um 0 0 0 c metal3
+box values 85.000um 30.500um 85.800um 31.300um
+label BP3 FreeSans 0.4um 0 0 0 c metal3
+box values 108.600um 31.800um 109.400um 32.600um
+label BP4 FreeSans 0.4um 0 0 0 c metal3
+box values 132.200um 33.100um 133.000um 33.900um
+label BP5 FreeSans 0.4um 0 0 0 c metal3
+box values 155.800um 34.400um 156.600um 35.200um
+label BP6 FreeSans 0.4um 0 0 0 c metal3
+property MASKHINTS_DUALGATE "-1000 -3320 47000 17360"
+property FIXED_BBOX "-1000 -3200 47000 17240"
+select top cell
+drc catchup; drc check; drc catchup
+puts "DRC_COUNT: [drc listall count total]"
+foreach {w b} [drc listall why] { puts "WHY: $w  n=[llength $b] first=[lindex $b 0]" }
+save adc_core
+gds write adc_core.gds
+quit -noprompt

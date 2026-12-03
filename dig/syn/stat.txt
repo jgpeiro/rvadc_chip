@@ -1,0 +1,54 @@
+
+16. Printing statistics.
+
+=== soc_dig ===
+
+   Number of wires:               4653
+   Number of wire bits:           4678
+   Number of public wires:        1000
+   Number of public wire bits:    1025
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               4674
+     gf180mcu_fd_sc_mcu7t5v0__and2_1    109
+     gf180mcu_fd_sc_mcu7t5v0__and3_1     21
+     gf180mcu_fd_sc_mcu7t5v0__and4_1      4
+     gf180mcu_fd_sc_mcu7t5v0__aoi211_1     42
+     gf180mcu_fd_sc_mcu7t5v0__aoi21_1    214
+     gf180mcu_fd_sc_mcu7t5v0__aoi221_1     37
+     gf180mcu_fd_sc_mcu7t5v0__aoi222_1      4
+     gf180mcu_fd_sc_mcu7t5v0__aoi22_1    159
+     gf180mcu_fd_sc_mcu7t5v0__buf_1     88
+     gf180mcu_fd_sc_mcu7t5v0__clkinv_1    214
+     gf180mcu_fd_sc_mcu7t5v0__dffq_1    886
+     gf180mcu_fd_sc_mcu7t5v0__dffrnq_1     53
+     gf180mcu_fd_sc_mcu7t5v0__dffsnq_1     12
+     gf180mcu_fd_sc_mcu7t5v0__mux2_1    705
+     gf180mcu_fd_sc_mcu7t5v0__mux4_1    165
+     gf180mcu_fd_sc_mcu7t5v0__nand2_1    627
+     gf180mcu_fd_sc_mcu7t5v0__nand3_1     85
+     gf180mcu_fd_sc_mcu7t5v0__nand4_1     25
+     gf180mcu_fd_sc_mcu7t5v0__nor2_1    318
+     gf180mcu_fd_sc_mcu7t5v0__nor3_1     38
+     gf180mcu_fd_sc_mcu7t5v0__nor4_1     11
+     gf180mcu_fd_sc_mcu7t5v0__oai211_1    163
+     gf180mcu_fd_sc_mcu7t5v0__oai21_1    287
+     gf180mcu_fd_sc_mcu7t5v0__oai221_1     45
+     gf180mcu_fd_sc_mcu7t5v0__oai222_1      4
+     gf180mcu_fd_sc_mcu7t5v0__oai22_1     23
+     gf180mcu_fd_sc_mcu7t5v0__oai31_1     43
+     gf180mcu_fd_sc_mcu7t5v0__oai32_1     11
+     gf180mcu_fd_sc_mcu7t5v0__oai33_1      1
+     gf180mcu_fd_sc_mcu7t5v0__or2_1    105
+     gf180mcu_fd_sc_mcu7t5v0__or3_1      7
+     gf180mcu_fd_sc_mcu7t5v0__or4_1      8
+     gf180mcu_fd_sc_mcu7t5v0__tieh      1
+     gf180mcu_fd_sc_mcu7t5v0__xnor2_1     19
+     gf180mcu_fd_sc_mcu7t5v0__xnor3_1      6
+     gf180mcu_fd_sc_mcu7t5v0__xor2_1    119
+     gf180mcu_fd_sc_mcu7t5v0__xor3_1     15
+
+   Chip area for module '\soc_dig': 139913.267200
+     of which used for sequential elements: 61307.545600 (43.82%)
+

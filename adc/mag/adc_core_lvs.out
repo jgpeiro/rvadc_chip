@@ -1,0 +1,153 @@
+
+Circuit 1 cell pfet_06v0 and Circuit 2 cell pfet_06v0 are black boxes.
+Warning: Equate pins:  cell pfet_06v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_06v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_06v0                       |Circuit 2: pfet_06v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_06v0 and pfet_06v0 are equivalent.
+
+Circuit 1 cell nfet_06v0 and Circuit 2 cell nfet_06v0 are black boxes.
+Warning: Equate pins:  cell nfet_06v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_06v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_06v0                       |Circuit 2: nfet_06v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_06v0 and nfet_06v0 are equivalent.
+
+Cell sa_comp (0) disconnected node: m3_0_3500#
+Subcircuit summary:
+Circuit 1: sa_comp                         |Circuit 2: sa_comp                         
+-------------------------------------------|-------------------------------------------
+pfet_06v0 (8)                              |pfet_06v0 (8)                              
+nfet_06v0 (7)                              |nfet_06v0 (7)                              
+Number of devices: 15                      |Number of devices: 15                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port errors.
+
+Subcircuit pins:
+Circuit 1: sa_comp                         |Circuit 2: sa_comp                         
+-------------------------------------------|-------------------------------------------
+INN                                        |INN                                        
+INP                                        |INP                                        
+VSS                                        |VSS                                        
+COMP_N                                     |COMP_N                                     
+COMP_P                                     |COMP_P                                     
+VDD                                        |VDD                                        
+CLK                                        |CLK                                        
+m3_0_3500#                                 |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sa_comp and sa_comp are equivalent.
+  Flattening non-matched subcircuits sa_comp sa_comp
+
+Class bpsw (0):  Merged 1 parallel devices.
+Subcircuit summary:
+Circuit 1: bpsw                            |Circuit 2: bpsw                            
+-------------------------------------------|-------------------------------------------
+pfet_06v0 (4->3)                           |pfet_06v0 (3)                              
+nfet_06v0 (3)                              |nfet_06v0 (3)                              
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: bpsw                            |Circuit 2: bpsw                            
+-------------------------------------------|-------------------------------------------
+PG                                         |PG                                         
+VREF                                       |VREF                                       
+NG                                         |NG                                         
+VSS                                        |VSS                                        
+VCM                                        |VCM                                        
+BP                                         |BP                                         
+VDD                                        |VDD                                        
+CM                                         |CM                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes bpsw and bpsw are equivalent.
+
+Circuit 1 cell cap_mim_2f0_m4m5_noshield and Circuit 2 cell cap_mim_2f0_m4m5_noshield are black boxes.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_mim_2f0_m4m5_noshield is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_mim_2f0_m4m5_noshield       |Circuit 2: cap_mim_2f0_m4m5_noshield       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_mim_2f0_m4m5_noshield and cap_mim_2f0_m4m5_noshield are equivalent.
+Flattening unmatched subcell topsw in circuit adc_core (0)(1 instance)
+
+Class adc_core (0):  Merged 121 parallel devices.
+Subcircuit summary:
+Circuit 1: adc_core                        |Circuit 2: adc_core                        
+-------------------------------------------|-------------------------------------------
+pfet_06v0 (11->10)                         |pfet_06v0 (10)                             
+nfet_06v0 (9)                              |nfet_06v0 (9)                              
+bpsw (7)                                   |bpsw (7)                                   
+cap_mim_2f0_m4m5_noshield (128->8)         |cap_mim_2f0_m4m5_noshield (128->8)         
+Number of devices: 34                      |Number of devices: 34                      
+Number of nets: 44                         |Number of nets: 44                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: adc_core                        |Circuit 2: adc_core                        
+-------------------------------------------|-------------------------------------------
+CM6                                        |CM6                                        
+CM5                                        |CM5                                        
+CM4                                        |CM4                                        
+CM3                                        |CM3                                        
+CM2                                        |CM2                                        
+CM1                                        |CM1                                        
+CM0                                        |CM0                                        
+PG6                                        |PG6                                        
+PG5                                        |PG5                                        
+PG4                                        |PG4                                        
+PG3                                        |PG3                                        
+PG2                                        |PG2                                        
+PG1                                        |PG1                                        
+PG0                                        |PG0                                        
+NG6                                        |NG6                                        
+NG5                                        |NG5                                        
+NG4                                        |NG4                                        
+NG3                                        |NG3                                        
+NG2                                        |NG2                                        
+NG1                                        |NG1                                        
+NG0                                        |NG0                                        
+COMP_CLK                                   |COMP_CLK                                   
+VCM                                        |VCM                                        
+VREF                                       |VREF                                       
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+VIN                                        |VIN                                        
+COMP_P                                     |COMP_P                                     
+COMP_N                                     |COMP_N                                     
+SAMP                                       |SAMP                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes adc_core and adc_core are equivalent.
+
+Final result: Circuits match uniquely.
+.

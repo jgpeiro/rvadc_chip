@@ -1,0 +1,4 @@
+source /opt/conda/envs/eda/share/pdk/gf180mcuC/libs.tech/xschem/xschemrc
+append XSCHEM_LIBRARY_PATH :/opt/conda/envs/eda/share/pdk/gf180mcuC/libs.tech/xschem
+append XSCHEM_LIBRARY_PATH :[pwd]
+set 180MCU_MODELS /opt/conda/envs/eda/share/pdk/gf180mcuC/libs.tech/ngspice

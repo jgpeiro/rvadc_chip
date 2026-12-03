@@ -1,0 +1,497 @@
+OpenROAD f12e2f474102bfb875eeee57fb610d7d7de17770 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0222] Reading LEF file: /opt/conda/envs/eda/share/pdk/gf180mcuC/libs.ref/gf180mcu_fd_sc_mcu7t5v0/techlef/gf180mcu_fd_sc_mcu7t5v0__nom.tlef
+[INFO ODB-0223]     Created 15 technology layers
+[INFO ODB-0224]     Created 60 technology vias
+[INFO ODB-0226] Finished LEF file:  /opt/conda/envs/eda/share/pdk/gf180mcuC/libs.ref/gf180mcu_fd_sc_mcu7t5v0/techlef/gf180mcu_fd_sc_mcu7t5v0__nom.tlef
+[INFO ODB-0222] Reading LEF file: /opt/conda/envs/eda/share/pdk/gf180mcuC/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lef/gf180mcu_fd_sc_mcu7t5v0.lef
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /opt/conda/envs/eda/share/pdk/gf180mcuC/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lef/gf180mcu_fd_sc_mcu7t5v0.lef at line 2.
+
+[INFO ODB-0225]     Created 229 library cells
+[INFO ODB-0226] Finished LEF file:  /opt/conda/envs/eda/share/pdk/gf180mcuC/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lef/gf180mcu_fd_sc_mcu7t5v0.lef
+[WARNING IFP-0028] Core area lower left (28.000, 28.000) snapped to (28.000, 31.360).
+[INFO IFP-0001] Added 143 rows of 1007 sites.
+[INFO TAP-0001] Found 0 macro blocks.
+[INFO TAP-0002] Original rows: 143
+[INFO TAP-0003] Created 0 rows for a total of 143 rows.
+[INFO TAP-0004] Inserted 286 endcaps.
+[INFO TAP-0005] Inserted 2030 tapcells.
+[INFO PPL-0070] Pin cm[0] placed at (190um, 619um).
+[INFO PPL-0070] Pin pg[0] placed at (212um, 619um).
+[INFO PPL-0070] Pin ng[0] placed at (209um, 619um).
+[INFO PPL-0070] Pin cm[1] placed at (214um, 619um).
+[INFO PPL-0070] Pin pg[1] placed at (236um, 619um).
+[INFO PPL-0070] Pin ng[1] placed at (233um, 619um).
+[INFO PPL-0070] Pin cm[2] placed at (238um, 619um).
+[INFO PPL-0070] Pin pg[2] placed at (259um, 619um).
+[INFO PPL-0070] Pin ng[2] placed at (256um, 619um).
+[INFO PPL-0070] Pin cm[3] placed at (261um, 619um).
+[INFO PPL-0070] Pin pg[3] placed at (283um, 619um).
+[INFO PPL-0070] Pin ng[3] placed at (280um, 619um).
+[INFO PPL-0070] Pin cm[4] placed at (285um, 619um).
+[INFO PPL-0070] Pin pg[4] placed at (307um, 619um).
+[INFO PPL-0070] Pin ng[4] placed at (303um, 619um).
+[INFO PPL-0070] Pin cm[5] placed at (308um, 619um).
+[INFO PPL-0070] Pin pg[5] placed at (330um, 619um).
+[INFO PPL-0070] Pin ng[5] placed at (327um, 619um).
+[INFO PPL-0070] Pin cm[6] placed at (332um, 619um).
+[INFO PPL-0070] Pin pg[6] placed at (354um, 619um).
+[INFO PPL-0070] Pin ng[6] placed at (351um, 619um).
+[INFO PPL-0070] Pin samp placed at (361um, 619um).
+[INFO PPL-0070] Pin comp_clk placed at (379um, 619um).
+[INFO PPL-0070] Pin comp_p placed at (409um, 619um).
+[INFO PPL-0070] Pin comp_n placed at (415um, 619um).
+[INFO PPL-0070] Pin clk placed at (180um, 1um).
+[INFO PPL-0070] Pin resetn placed at (205um, 1um).
+[INFO PPL-0070] Pin gpio_out[0] placed at (231um, 1um).
+[INFO PPL-0070] Pin gpio_out[1] placed at (257um, 1um).
+[INFO PPL-0070] Pin gpio_out[2] placed at (283um, 1um).
+[INFO PPL-0070] Pin gpio_out[3] placed at (308um, 1um).
+[INFO PPL-0070] Pin gpio_out[4] placed at (334um, 1um).
+[INFO PPL-0070] Pin gpio_out[5] placed at (360um, 1um).
+[INFO PPL-0070] Pin gpio_out[6] placed at (386um, 1um).
+[INFO PPL-0070] Pin gpio_out[7] placed at (411um, 1um).
+[INFO PDN-0008] Design name is soc_dig.
+[INFO PDN-0009] Reading technology data.
+[WARNING PDN-0018] No macro grid specifications found - no straps added.
+[INFO PDN-0011] ****** INFO ******
+Type: stdcell, core
+    Core Rings
+      Layer: Metal5  -  width: 1.600  spacing: 1.700  core_offset: 4.000 
+      Layer: Metal4  -  width: 1.600  spacing: 1.700  core_offset: 4.000 
+    Stdcell Rails
+      Layer: Metal1  -  width: 0.600  pitch: 7.840 
+    Straps
+      Layer: Metal4  -  width: 1.600  pitch: 50.000  offset: 20.000 
+    Connect: {Metal1 Metal4} {Metal4 Metal5}
+[INFO PDN-0012] **** END INFO ****
+[INFO PDN-0013] Inserting stdcell grid - core.
+[INFO PDN-0015] Writing to database.
+[INFO GPL-0002] DBU: 2000
+[INFO GPL-0003] SiteSize: 1120 7840
+[INFO GPL-0004] CoreAreaLxLy: 56000 62720
+[INFO GPL-0005] CoreAreaUxUy: 1183840 1183840
+[INFO GPL-0006] NumInstances: 6704
+[INFO GPL-0007] NumPlaceInstances: 4674
+[INFO GPL-0008] NumFixedInstances: 2030
+[INFO GPL-0009] NumDummyInstances: 0
+[INFO GPL-0010] NumNets: 4678
+[INFO GPL-0011] NumPins: 17127
+[INFO GPL-0012] DieAreaLxLy: 0 0
+[INFO GPL-0013] DieAreaUxUy: 1240000 1240000
+[INFO GPL-0014] CoreAreaLxLy: 56000 62720
+[INFO GPL-0015] CoreAreaUxUy: 1183840 1183840
+[INFO GPL-0016] CoreArea: 1264443980800
+[INFO GPL-0017] NonPlaceInstsArea: 35650048000
+[INFO GPL-0018] PlaceInstsArea: 559653068800
+[INFO GPL-0019] Util(%): 45.54
+[INFO GPL-0020] StdInstsArea: 559653068800
+[INFO GPL-0021] MacroInstsArea: 0
+[InitialPlace]  Iter: 1 CG residual: 0.00355822 HPWL: 184974720
+[InitialPlace]  Iter: 2 CG residual: 0.00447859 HPWL: 168993389
+[InitialPlace]  Iter: 3 CG residual: 0.00522111 HPWL: 167891811
+[InitialPlace]  Iter: 4 CG residual: 0.00427382 HPWL: 166713557
+[InitialPlace]  Iter: 5 CG residual: 0.00031065 HPWL: 165750988
+[InitialPlace]  Iter: 6 CG residual: 0.00631425 HPWL: 164730847
+[InitialPlace]  Iter: 7 CG residual: 0.00165236 HPWL: 165100760
+[InitialPlace]  Iter: 8 CG residual: 0.00092976 HPWL: 165020302
+[InitialPlace]  Iter: 9 CG residual: 0.00010871 HPWL: 164599781
+[InitialPlace]  Iter: 10 CG residual: 0.00002158 HPWL: 164417837
+[InitialPlace]  Iter: 11 CG residual: 0.00002012 HPWL: 164339237
+[InitialPlace]  Iter: 12 CG residual: 0.00001444 HPWL: 164407284
+[InitialPlace]  Iter: 13 CG residual: 0.00001291 HPWL: 164389669
+[InitialPlace]  Iter: 14 CG residual: 0.00001990 HPWL: 164441073
+[InitialPlace]  Iter: 15 CG residual: 0.00001588 HPWL: 164397436
+[InitialPlace]  Iter: 16 CG residual: 0.00001488 HPWL: 164453158
+[InitialPlace]  Iter: 17 CG residual: 0.00000916 HPWL: 164438296
+[INFO GPL-0031] FillerInit: NumGCells: 5683
+[INFO GPL-0032] FillerInit: NumGNets: 4678
+[INFO GPL-0033] FillerInit: NumGPins: 17127
+[INFO GPL-0023] TargetDensity: 0.55
+[INFO GPL-0024] AveragePlaceInstArea: 119737498
+[INFO GPL-0025] IdealBinArea: 217704528
+[INFO GPL-0026] IdealBinCnt: 5808
+[INFO GPL-0027] TotalBinArea: 1264443980800
+[INFO GPL-0028] BinCnt: 64 64
+[INFO GPL-0029] BinSize: 17623 17518
+[INFO GPL-0030] NumBins: 4096
+[NesterovSolve] Iter: 1 overflow: 0.992982 HPWL: 43216448
+[NesterovSolve] Iter: 10 overflow: 0.969723 HPWL: 60387036
+[NesterovSolve] Iter: 20 overflow: 0.962197 HPWL: 69877559
+[NesterovSolve] Iter: 30 overflow: 0.960222 HPWL: 74241636
+[NesterovSolve] Iter: 40 overflow: 0.959395 HPWL: 76472427
+[NesterovSolve] Iter: 50 overflow: 0.958342 HPWL: 77009858
+[NesterovSolve] Iter: 60 overflow: 0.957346 HPWL: 76374642
+[NesterovSolve] Iter: 70 overflow: 0.955597 HPWL: 75062587
+[NesterovSolve] Iter: 80 overflow: 0.954117 HPWL: 73709470
+[NesterovSolve] Iter: 90 overflow: 0.952965 HPWL: 72560865
+[NesterovSolve] Iter: 100 overflow: 0.951761 HPWL: 71572405
+[NesterovSolve] Iter: 110 overflow: 0.95072 HPWL: 70748618
+[NesterovSolve] Iter: 120 overflow: 0.950199 HPWL: 70008713
+[NesterovSolve] Iter: 130 overflow: 0.949608 HPWL: 69219446
+[NesterovSolve] Iter: 140 overflow: 0.949202 HPWL: 68377337
+[NesterovSolve] Iter: 150 overflow: 0.948414 HPWL: 67621140
+[NesterovSolve] Iter: 160 overflow: 0.947228 HPWL: 67258866
+[NesterovSolve] Iter: 170 overflow: 0.946052 HPWL: 67678895
+[NesterovSolve] Iter: 180 overflow: 0.943759 HPWL: 69324623
+[NesterovSolve] Iter: 190 overflow: 0.942048 HPWL: 72428376
+[NesterovSolve] Iter: 200 overflow: 0.939824 HPWL: 77187391
+[NesterovSolve] Iter: 210 overflow: 0.935618 HPWL: 84323245
+[NesterovSolve] Iter: 220 overflow: 0.927869 HPWL: 94475974
+[NesterovSolve] Iter: 230 overflow: 0.917864 HPWL: 106311118
+[NesterovSolve] Iter: 240 overflow: 0.903311 HPWL: 119093809
+[NesterovSolve] Iter: 250 overflow: 0.886473 HPWL: 134852526
+[NesterovSolve] Iter: 260 overflow: 0.863656 HPWL: 153931284
+[NesterovSolve] Iter: 270 overflow: 0.835337 HPWL: 174425441
+[NesterovSolve] Iter: 280 overflow: 0.800656 HPWL: 192509614
+[NesterovSolve] Iter: 290 overflow: 0.765445 HPWL: 208945241
+[NesterovSolve] Iter: 300 overflow: 0.724951 HPWL: 228078737
+[NesterovSolve] Iter: 310 overflow: 0.683672 HPWL: 247021044
+[NesterovSolve] Iter: 320 overflow: 0.638741 HPWL: 264569239
+[NesterovSolve] Iter: 330 overflow: 0.589258 HPWL: 279000893
+[NesterovSolve] Iter: 340 overflow: 0.539319 HPWL: 291874824
+[NesterovSolve] Iter: 350 overflow: 0.492242 HPWL: 304056834
+[NesterovSolve] Iter: 360 overflow: 0.443392 HPWL: 310450058
+[NesterovSolve] Iter: 370 overflow: 0.404599 HPWL: 313051856
+[NesterovSolve] Iter: 380 overflow: 0.364842 HPWL: 315162342
+[NesterovSolve] Iter: 390 overflow: 0.324795 HPWL: 316514628
+[NesterovSolve] Iter: 400 overflow: 0.292034 HPWL: 315982621
+[NesterovSolve] Iter: 410 overflow: 0.26189 HPWL: 316386836
+[NesterovSolve] Iter: 420 overflow: 0.237504 HPWL: 316329578
+[NesterovSolve] Iter: 430 overflow: 0.212582 HPWL: 316826461
+[NesterovSolve] Iter: 440 overflow: 0.187917 HPWL: 317816512
+[NesterovSolve] Iter: 450 overflow: 0.161892 HPWL: 318557738
+[NesterovSolve] Iter: 460 overflow: 0.135661 HPWL: 319277279
+[NesterovSolve] Iter: 470 overflow: 0.116847 HPWL: 320299284
+[NesterovSolve] Finished with Overflow: 0.099503
+[INFO RSZ-0058] Using max wire length 6781um.
+[INFO RSZ-0034] Found 8 slew violations.
+[INFO RSZ-0036] Found 7 capacitance violations.
+[INFO RSZ-0038] Inserted 10 buffers in 8 nets.
+[INFO RSZ-0039] Resized 773 instances.
+Placement Analysis
+---------------------------------
+total displacement      18273.6 u
+average displacement        2.6 u
+max displacement           35.5 u
+original HPWL          167092.0 u
+legalized HPWL         184274.7 u
+delta HPWL                   10 %
+
+[INFO CTS-0039] Number of created patterns = 49104.
+[INFO CTS-0084] Compiling LUT.
+Min. len    Max. len    Min. cap    Max. cap    Min. slew   Max. slew
+2           8           1           36          1           147         
+[WARNING CTS-0043] 3168 wires are pure wire and no slew degradation.
+TritonCTS forced slew degradation on these wires.
+[INFO CTS-0046]     Number of wire segments: 49104.
+[INFO CTS-0047]     Number of keys in characterization LUT: 1900.
+[INFO CTS-0048]     Actual min input cap: 2.
+[INFO CTS-0007] Net "clk" found for clock "clk".
+[INFO CTS-0010]  Clock net "clk" has 951 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 2 buffer(s) types.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 951.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 38000  dbu (19 um).
+[INFO CTS-0019]  Total number of sinks after clustering: 21.
+[INFO CTS-0024]  Normalized sink region: [(3.28083, 4.18275), (28.3813, 28.5621)].
+[INFO CTS-0025]     Width:  25.1005.
+[INFO CTS-0026]     Height: 24.3794.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 11
+    Sub-region size: 12.5502 X 24.3794
+[INFO CTS-0034]     Segment length (rounded): 6.
+    Key: 168 outSlew: 2 load: 1 length: 6 isBuffered: false
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 21.
+[INFO CTS-0036]  Average source sink dist: 125337.76 dbu.
+[INFO CTS-0037]  Number of outlier sinks: 0.
+[INFO CTS-0018]     Created 24 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 24 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 10:1, 11:1, 31:1, 36:1, 38:1, 40:2, 41:2, 43:1, 44:1, 46:2, 48:2, 49:1, 50:3, 51:2, 53:1, 55:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 951
+[INFO CTS-0100]  Leaf buffers 21
+[INFO CTS-0101]  Average sink wire length 822.90 um
+[INFO CTS-0102]  Path depth 3 - 3
+[INFO RSZ-0033] No hold violations found.
+Placement Analysis
+---------------------------------
+total displacement        920.8 u
+average displacement        0.1 u
+max displacement           16.8 u
+original HPWL          190460.2 u
+legalized HPWL         191290.0 u
+delta HPWL                    0 %
+
+[WARNING DRT-0140] SpacingRange unsupported.
+[WARNING DRT-0140] SpacingRange unsupported.
+[WARNING DRT-0140] SpacingRange unsupported.
+[WARNING DRT-0140] SpacingRange unsupported.
+[WARNING DRT-0140] SpacingRange unsupported.
+[INFO DRT-0167] List of default vias:
+  Layer Via1
+    default via: Via1_HV
+  Layer Via2
+    default via: Via2_VH
+  Layer Via3
+    default via: Via3_HV
+  Layer Via4
+    default via: Via4_1_VH
+[INFO DRT-0168] Init region query.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] CON shape region query size = 0.
+[INFO DRT-0033] Metal1 shape region query size = 140510.
+[INFO DRT-0033] Via1 shape region query size = 5616.
+[INFO DRT-0033] Metal2 shape region query size = 3779.
+[INFO DRT-0033] Via2 shape region query size = 5616.
+[INFO DRT-0033] Metal3 shape region query size = 3744.
+[INFO DRT-0033] Via3 shape region query size = 5616.
+[INFO DRT-0033] Metal4 shape region query size = 1950.
+[INFO DRT-0033] Via4 shape region query size = 468.
+[INFO DRT-0033] Metal5 shape region query size = 56.
+
+Generating GCell with size = 15 tracks, using layer Metal1 pitch  = 0.56
+Metal1 H Track-Pitch = 0.56000  line-2-Via Pitch = 0.47500
+Metal2 V Track-Pitch = 0.56000  line-2-Via Pitch = 0.56000
+Metal3 H Track-Pitch = 0.56000  line-2-Via Pitch = 0.56000
+Metal4 V Track-Pitch = 0.56000  line-2-Via Pitch = 0.56000
+Metal5 H Track-Pitch = 0.90000  line-2-Via Pitch = 0.82000
+
+initializing congestion map...
+             Routing   #Avail     #Track     #Total     %Gcell
+Layer      Direction    Track    Blocked      Gcell    Blocked
+--------------------------------------------------------------
+Metal1          H        1107          0       5329     52.28%
+Metal2          V        1107          0       5329      0.00%
+Metal3          H        1107          0       5329      0.00%
+Metal4          V        1107          0       5329      0.00%
+Metal5          H         689          0       5329      0.00%
+--------------------------------------------------------------
+Total                    5117      0.00%      26645     10.46%
+
+
+generating net topology...
+done net topology...
+[INFO DRT-0032] FR_MASTERSLICE grObj region query size = 0.
+[INFO DRT-0032] CON grObj region query size = 0.
+[INFO DRT-0032] Metal1 grObj region query size = 14642.
+[INFO DRT-0032] Via1 grObj region query size = 0.
+[INFO DRT-0032] Metal2 grObj region query size = 0.
+[INFO DRT-0032] Via2 grObj region query size = 0.
+[INFO DRT-0032] Metal3 grObj region query size = 0.
+[INFO DRT-0032] Via3 grObj region query size = 0.
+[INFO DRT-0032] Metal4 grObj region query size = 0.
+[INFO DRT-0032] Via4 grObj region query size = 0.
+[INFO DRT-0032] Metal5 grObj region query size = 0.
+              #OverCon  %OverCon
+Direction        GCell     GCell
+--------------------------------
+    H               0     0.00%
+    V               0     0.00%
+worstConH:  58.97%
+worstConV:  80.00%
+
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 295.80 (MB), peak = 295.56 (MB)
+
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 295.85 (MB), peak = 295.68 (MB)
+
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 295.85 (MB), peak = 295.68 (MB)
+
+              #OverCon  %OverCon
+Direction        GCell     GCell
+--------------------------------
+    H               0     0.00%
+    V               0     0.00%
+worstConH:  58.97%
+worstConV:  80.00%
+
+layer assignment...
+done layer assignment...
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 298.93 (MB), peak = 298.68 (MB)
+
+---------- Metal1 ----------
+numOverConGCell: 0, %OverConGCell:   0.00%
+---------- Metal2 ----------
+numOverConGCell: 1, %OverConGCell:   0.02%
+---------- Metal3 ----------
+numOverConGCell: 0, %OverConGCell:   0.00%
+---------- Metal4 ----------
+numOverConGCell: 0, %OverConGCell:   0.00%
+---------- Metal5 ----------
+numOverConGCell: 0, %OverConGCell:   0.00%
+
+[WARNING DRT-0203] dbGcellGrid already exists in db. Clearing existing dbGCellGrid.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] CON guide region query size = 0.
+[INFO DRT-0036] Metal1 guide region query size = 14676.
+[INFO DRT-0036] Via1 guide region query size = 0.
+[INFO DRT-0036] Metal2 guide region query size = 12283.
+[INFO DRT-0036] Via2 guide region query size = 0.
+[INFO DRT-0036] Metal3 guide region query size = 7438.
+[INFO DRT-0036] Via3 guide region query size = 0.
+[INFO DRT-0036] Metal4 guide region query size = 1608.
+[INFO DRT-0036] Via4 guide region query size = 0.
+[INFO DRT-0036] Metal5 guide region query size = 368.
+[INFO DRT-0179] Init gr pin query.
+[INFO DPL-0001] Placed 9458 filler instances.
+Design area 167044 u^2 53% utilization.
+Startpoint: resetn (input port clocked by clk)
+Endpoint: _7403_ (recovery check against rising-edge clock clk)
+Path Group: **async_default**
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (propagated)
+   5.000    5.000 ^ input external delay
+   0.000    5.000 ^ resetn (in)
+   0.000    5.000 ^ _7403_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_4)
+            5.000   data arrival time
+
+  50.000   50.000   clock clk (rise edge)
+   1.216   51.216   clock network delay (propagated)
+  -0.500   50.716   clock uncertainty
+   0.000   50.716   clock reconvergence pessimism
+           50.716 ^ _7403_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_4)
+   0.206   50.922   library recovery time
+           50.922   data required time
+-----------------------------------------------------------
+           50.922   data required time
+           -5.000   data arrival time
+-----------------------------------------------------------
+           45.922   slack (MET)
+
+
+Startpoint: _7842_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _7763_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   1.164    1.164   clock network delay (propagated)
+   0.000    1.164 ^ _7842_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
+   1.093    2.256 ^ _7842_/Q (gf180mcu_fd_sc_mcu7t5v0__dffq_2)
+   1.269    3.525 ^ _4401_/Z (gf180mcu_fd_sc_mcu7t5v0__and2_4)
+   0.527    4.052 ^ _5681_/Z (gf180mcu_fd_sc_mcu7t5v0__mux2_2)
+   0.231    4.283 v _5783_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+   0.351    4.634 ^ _5797_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_2)
+   0.238    4.872 v _5804_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_2)
+   0.572    5.444 ^ _5823_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_2)
+   0.306    5.750 v _5836_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai211_1)
+   0.516    6.265 v _5860_/Z (gf180mcu_fd_sc_mcu7t5v0__and3_1)
+   0.536    6.801 ^ _5867_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_2)
+   0.243    7.044 v _5883_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_2)
+   0.365    7.409 ^ _5907_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai211_1)
+   0.581    7.990 ^ _5909_/Z (gf180mcu_fd_sc_mcu7t5v0__and3_1)
+   0.281    8.271 v _5928_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai33_2)
+   0.343    8.614 ^ _5952_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai211_1)
+   0.675    9.289 ^ _5954_/Z (gf180mcu_fd_sc_mcu7t5v0__and3_1)
+   0.235    9.523 v _5978_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_4)
+   0.374    9.897 ^ _6000_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai211_2)
+   0.758   10.655 ^ _6020_/Z (gf180mcu_fd_sc_mcu7t5v0__and4_1)
+   0.286   10.941 v _6047_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_4)
+   0.884   11.826 v _6095_/Z (gf180mcu_fd_sc_mcu7t5v0__or4_1)
+   0.460   12.286 ^ _6102_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi21_1)
+   0.275   12.562 v _6118_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_1)
+   0.482   13.043 v _6120_/Z (gf180mcu_fd_sc_mcu7t5v0__or2_1)
+   0.360   13.403 ^ _6123_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_1)
+   0.147   13.550 v _6126_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+   0.000   13.550 v _7763_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+           13.550   data arrival time
+
+  50.000   50.000   clock clk (rise edge)
+   1.172   51.172   clock network delay (propagated)
+  -0.500   50.672   clock uncertainty
+   0.000   50.672   clock reconvergence pessimism
+           50.672 ^ _7763_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+  -0.241   50.431   library setup time
+           50.431   data required time
+-----------------------------------------------------------
+           50.431   data required time
+          -13.550   data arrival time
+-----------------------------------------------------------
+           36.880   slack (MET)
+
+
+Startpoint: _7403_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _7501_ (removal check against rising-edge clock clk)
+Path Group: **async_default**
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   1.216    1.216   clock network delay (propagated)
+   0.000    1.216 ^ _7403_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_4)
+   2.121    3.337 ^ _7403_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_4)
+   0.008    3.345 ^ _7501_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_4)
+            3.345   data arrival time
+
+   0.000    0.000   clock clk (rise edge)
+   1.215    1.215   clock network delay (propagated)
+   0.500    1.715   clock uncertainty
+   0.000    1.715   clock reconvergence pessimism
+            1.715 ^ _7501_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_4)
+   0.467    2.181   library removal time
+            2.181   data required time
+-----------------------------------------------------------
+            2.181   data required time
+           -3.345   data arrival time
+-----------------------------------------------------------
+            1.164   slack (MET)
+
+
+Startpoint: _7402_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _7403_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   1.216    1.216   clock network delay (propagated)
+   0.000    1.216 ^ _7402_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+   0.716    1.932 v _7402_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+   0.000    1.932 v _7403_/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_4)
+            1.932   data arrival time
+
+   0.000    0.000   clock clk (rise edge)
+   1.216    1.216   clock network delay (propagated)
+   0.500    1.716   clock uncertainty
+   0.000    1.716   clock reconvergence pessimism
+            1.716 ^ _7403_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_4)
+   0.174    1.890   library hold time
+            1.890   data required time
+-----------------------------------------------------------
+            1.890   data required time
+           -1.932   data arrival time
+-----------------------------------------------------------
+            0.042   slack (MET)
+
+
+tns 0.00
+wns 0.00
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power
+----------------------------------------------------------------
+Sequential             1.11e-02   8.72e-04   2.01e-07   1.20e-02  56.5%
+Combinational          4.49e-03   4.74e-03   1.23e-06   9.23e-03  43.5%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.56e-02   5.62e-03   1.43e-06   2.12e-02 100.0%
+                          73.5%      26.5%       0.0%

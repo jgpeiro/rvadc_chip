@@ -1,0 +1,179 @@
+* NGSPICE file created from adc_core.ext - technology: gf180mcuC
+
+.subckt topsw SAMP VIN X VDD VSS m3_0_3500# m3_0_n360#
+X0 a_540_400# SAMP VDD VDD pfet_06v0 ad=2p pd=6u as=2p ps=6u w=2u l=0.7u
+X1 VIN a_540_400# X VDD pfet_06v0 ad=4p pd=10u as=2p ps=5u w=4u l=0.7u
+X2 a_540_400# SAMP VSS VSS nfet_06v0 ad=1p pd=4u as=1p ps=4u w=1u l=0.7u
+X3 X SAMP VIN VSS nfet_06v0 ad=4p pd=10u as=4p ps=10u w=4u l=0.7u
+X4 X a_540_400# VIN VDD pfet_06v0 ad=2p pd=5u as=4p ps=10u w=4u l=0.7u
+.ends
+
+.subckt sa_comp CLK COMP_P COMP_N INP INN VDD VSS m3_0_3500#
+X0 a_4000_320# CLK VDD VDD pfet_06v0 ad=1p pd=4u as=1p ps=4u w=1u l=0.7u
+X1 a_540_2100# CLK VDD VDD pfet_06v0 ad=1p pd=4u as=1p ps=4u w=1u l=0.7u
+X2 COMP_P a_540_2100# VSS VSS nfet_06v0 ad=1p pd=4u as=1p ps=4u w=1u l=0.7u
+X3 a_1740_400# CLK VDD VDD pfet_06v0 ad=1p pd=4u as=1p ps=4u w=1u l=0.7u
+X4 COMP_P a_540_2100# VDD VDD pfet_06v0 ad=2p pd=6u as=2p ps=6u w=2u l=0.7u
+X5 a_540_400# CLK VSS VSS nfet_06v0 ad=4p pd=10u as=4p ps=10u w=4u l=0.7u
+X6 COMP_N a_4000_320# VSS VSS nfet_06v0 ad=1p pd=4u as=1p ps=4u w=1u l=0.7u
+X7 a_540_2100# a_4000_320# VDD VDD pfet_06v0 ad=2p pd=6u as=2p ps=6u w=2u l=0.7u
+X8 a_2940_400# CLK VDD VDD pfet_06v0 ad=1p pd=4u as=1p ps=4u w=1u l=0.7u
+X9 COMP_N a_4000_320# VDD VDD pfet_06v0 ad=2p pd=6u as=2p ps=6u w=2u l=0.7u
+X10 a_4000_320# a_540_2100# VDD VDD pfet_06v0 ad=2p pd=6u as=2p ps=6u w=2u l=0.7u
+X11 a_1740_400# INP a_540_400# VSS nfet_06v0 ad=4p pd=10u as=4p ps=10u w=4u l=0.7u
+X12 a_540_2100# a_4000_320# a_1740_400# VSS nfet_06v0 ad=2p pd=6u as=2p ps=6u w=2u l=0.7u
+X13 a_2940_400# INN a_540_400# VSS nfet_06v0 ad=4p pd=10u as=4p ps=10u w=4u l=0.7u
+X14 a_4000_320# a_540_2100# a_2940_400# VSS nfet_06v0 ad=2p pd=6u as=2p ps=6u w=2u l=0.7u
+.ends
+
+.subckt bpsw CM NG PG BP VCM VREF VDD VSS
+X0 a_740_400# CM VDD VDD pfet_06v0 ad=2p pd=6u as=2p ps=6u w=2u l=0.7u
+X1 BP CM VCM VSS nfet_06v0 ad=2p pd=6u as=2p ps=6u w=2u l=0.7u
+X2 BP NG VSS VSS nfet_06v0 ad=4p pd=10u as=4p ps=10u w=4u l=0.7u
+X3 a_740_400# CM VSS VSS nfet_06v0 ad=1p pd=4u as=1p ps=4u w=1u l=0.7u
+X4 VREF PG BP VDD pfet_06v0 ad=4p pd=10u as=2p ps=5u w=4u l=0.7u
+X5 BP a_740_400# VCM VDD pfet_06v0 ad=4p pd=10u as=4p ps=10u w=4u l=0.7u
+X6 BP PG VREF VDD pfet_06v0 ad=2p pd=5u as=4p ps=10u w=4u l=0.7u
+.ends
+
+.subckt adc_core CM0 NG0 PG0 CM1 NG1 PG1 CM2 NG2 PG2 CM3 NG3 PG3 CM4 NG4 PG4 CM5 NG5
++ PG5 CM6 NG6 PG6 SAMP VIN COMP_CLK COMP_P COMP_N VCM VREF VSS VDD
+XXTS SAMP VIN X VDD VSS VREF VCM topsw
+XXCMP COMP_CLK COMP_P COMP_N X VCM VDD VSS VREF sa_comp
+XXSW0 CM0 NG0 PG0 BP0 VCM VREF VDD VSS bpsw
+XXSW1 CM1 NG1 PG1 BP1 VCM VREF VDD VSS bpsw
+XXSW2 CM2 NG2 PG2 BP2 VCM VREF VDD VSS bpsw
+XXSW3 CM3 NG3 PG3 BP3 VCM VREF VDD VSS bpsw
+XXSW4 CM4 NG4 PG4 BP4 VCM VREF VDD VSS bpsw
+XXSW5 CM5 NG5 PG5 BP5 VCM VREF VDD VSS bpsw
+XXSW6 CM6 NG6 PG6 BP6 VCM VREF VDD VSS bpsw
+X0 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X1 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X2 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X3 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X4 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X5 X BP3 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X6 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X7 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X8 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X9 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X10 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X11 X BP3 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X12 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X13 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X14 X BP2 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X15 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X16 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X17 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X18 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X19 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X20 X BP3 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X21 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X22 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X23 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X24 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X25 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X26 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X27 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X28 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X29 X BP2 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X30 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X31 X BP3 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X32 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X33 X BP0 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X34 X BP3 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X35 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X36 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X37 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X38 X BP1 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X39 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X40 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X41 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X42 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X43 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X44 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X45 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X46 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X47 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X48 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X49 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X50 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X51 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X52 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X53 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X54 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X55 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X56 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X57 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X58 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X59 X VCM cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X60 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X61 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X62 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X63 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X64 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X65 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X66 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X67 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X68 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X69 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X70 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X71 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X72 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X73 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X74 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X75 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X76 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X77 X BP3 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X78 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X79 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X80 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X81 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X82 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X83 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X84 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X85 X BP2 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X86 X BP3 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X87 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X88 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X89 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X90 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X91 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X92 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X93 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X94 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X95 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X96 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X97 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X98 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X99 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X100 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X101 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X102 X BP2 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X103 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X104 X BP3 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X105 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X106 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X107 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X108 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X109 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X110 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X111 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X112 X BP1 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X113 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X114 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X115 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X116 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X117 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X118 X BP5 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X119 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X120 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X121 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X122 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X123 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X124 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X125 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X126 X BP6 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+X127 X BP4 cap_mim_2f0_m4m5_noshield c_width=5u c_length=5u
+.ends
+

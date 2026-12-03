@@ -1,0 +1,13 @@
+read_verilog -defer ../../picorv32/picorv32.v ../../rtl/rom.v ../../rtl/sar_ctrl.v ../../rtl/soc_dig.v
+hierarchy -top soc_dig
+synth -top soc_dig -flatten
+dfflibmap -liberty /opt/conda/envs/eda/share/pdk/gf180mcuC/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib
+abc -D 50000 -liberty /opt/conda/envs/eda/share/pdk/gf180mcuC/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib
+opt_clean -purge
+hilomap -hicell gf180mcu_fd_sc_mcu7t5v0__tieh Z -locell gf180mcu_fd_sc_mcu7t5v0__tiel ZN
+setundef -zero
+splitnets
+insbuf -buf gf180mcu_fd_sc_mcu7t5v0__buf_1 I Z
+opt_clean -purge
+tee -o stat.txt stat -liberty /opt/conda/envs/eda/share/pdk/gf180mcuC/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib
+write_verilog -noattr -noexpr -nohex -nodec soc_dig_syn.v

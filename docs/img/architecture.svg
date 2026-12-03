@@ -1,0 +1,49 @@
+<svg viewBox="0 0 560 300" width="840" height="450" xmlns="http://www.w3.org/2000/svg" font-family="Roboto" font-size="9">
+ <style>.t{font-weight:bold;font-size:9.5px}.s{fill:#666;font-size:7.5px}.m{font-family:'Roboto Mono';font-size:7.5px;fill:#444}</style>
+ <rect x="5" y="5" width="550" height="290" rx="4" fill="#fafafa" stroke="#ddd"/>
+ <rect x="18" y="22" width="300" height="225" rx="6" fill="none" stroke="#9b8be0" stroke-dasharray="4 3"/>
+ <text x="26" y="36" class="t" fill="#6a4ce2">soc_dig: standard cells, 620 x 620 um, clk 20 MHz</text>
+ <rect x="30" y="48" width="95" height="78" rx="4" fill="#f1eefc" stroke="#6a4ce2"/>
+ <text x="77" y="68" class="t" text-anchor="middle">PicoRV32</text><text x="77" y="81" class="s" text-anchor="middle">RV32E, 16 registers</text>
+ <text x="77" y="93" class="s" text-anchor="middle">no MUL/DIV/IRQ</text><text x="77" y="112" class="m" text-anchor="middle">native mem bus</text>
+ <rect x="150" y="48" width="70" height="34" rx="4" fill="#e9f7ee" stroke="#2e9e5b"/>
+ <text x="185" y="63" class="t" text-anchor="middle">ROM</text><text x="185" y="75" class="m" text-anchor="middle">0x0000_0000</text>
+ <rect x="230" y="48" width="78" height="34" rx="4" fill="#eaf3fc" stroke="#257de0"/>
+ <text x="269" y="63" class="t" text-anchor="middle">GPIO_OUT</text><text x="269" y="75" class="m" text-anchor="middle">0x1000_0000</text>
+ <rect x="150" y="100" width="158" height="62" rx="4" fill="#fdecf1" stroke="#C51A4A"/>
+ <text x="229" y="116" class="t" text-anchor="middle" fill="#C51A4A">ADC peripheral + SAR FSM</text>
+ <text x="229" y="129" class="m" text-anchor="middle">0x2000_0000 CTRL / STATUS</text><text x="229" y="141" class="m" text-anchor="middle">0x2000_0004 DATA[7:0]</text>
+ <text x="229" y="154" class="s" text-anchor="middle">41 cycles per conversion</text>
+ <path d="M125 87 H140 V65 H150 M140 87 V131 H150 M140 65 V40 H269 V48" fill="none" stroke="#444" stroke-width="1"/>
+ <rect x="30" y="140" width="95" height="40" rx="4" fill="#fff6e5" stroke="#d28e05"/>
+ <text x="77" y="157" class="t" text-anchor="middle">clk, resetn</text><text x="77" y="170" class="s" text-anchor="middle">reset synchroniser</text>
+ <rect x="30" y="196" width="278" height="40" rx="4" fill="#fff" stroke="#bbb"/>
+ <text x="169" y="212" class="s" text-anchor="middle">Metal1 rails, Metal4 straps, Metal5/Metal4 ring; CTS: 24 buffers</text>
+ <text x="169" y="225" class="s" text-anchor="middle">4,674 cells, 53 % utilisation, +36.9 ns setup slack</text>
+ <rect x="350" y="22" width="195" height="225" rx="6" fill="none" stroke="#C51A4A" stroke-dasharray="4 3"/>
+ <text x="358" y="36" class="t" fill="#C51A4A">adc_core: custom analog, 240 x 102 um</text>
+ <rect x="362" y="48" width="170" height="52" rx="4" fill="#fdecf1" stroke="#C51A4A"/>
+ <text x="447" y="64" class="t" text-anchor="middle">CDAC, 128 + 1 MIM units</text><text x="447" y="77" class="s" text-anchor="middle">C6..C0 = 64..1 x 50 fF, dummy at VCM</text>
+ <text x="447" y="90" class="s" text-anchor="middle">top plate X (Metal5)</text>
+ <rect x="362" y="110" width="80" height="50" rx="4" fill="#fff" stroke="#C51A4A"/>
+ <text x="402" y="128" class="t" text-anchor="middle">7 x bpsw</text><text x="402" y="141" class="s" text-anchor="middle">VCM / VREF / VSS</text>
+ <rect x="452" y="110" width="80" height="50" rx="4" fill="#fff" stroke="#C51A4A"/>
+ <text x="492" y="128" class="t" text-anchor="middle">StrongARM</text><text x="492" y="141" class="s" text-anchor="middle">X vs VCM, ~1 ns</text>
+ <rect x="362" y="170" width="80" height="34" rx="4" fill="#fff" stroke="#C51A4A"/>
+ <text x="402" y="185" class="t" text-anchor="middle">input TG</text><text x="402" y="197" class="s" text-anchor="middle">X tracks VIN</text>
+ <rect x="452" y="170" width="80" height="34" rx="4" fill="#fff6e5" stroke="#d28e05"/>
+ <text x="492" y="185" class="t" text-anchor="middle">pins</text><text x="492" y="197" class="s" text-anchor="middle">VIN VCM VREF</text>
+ <path d="M308 131 H350" stroke="#C51A4A" stroke-width="2" marker-end="url(#a)"/>
+ <text x="329" y="124" class="m" text-anchor="middle">23 ctl</text>
+ <path d="M350 150 H308" stroke="#2e9e5b" stroke-width="1.5" marker-end="url(#b)"/>
+ <text x="329" y="160" class="m" text-anchor="middle">comp</text>
+ <defs><marker id="a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#C51A4A"/></marker>
+ <marker id="b" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#2e9e5b"/></marker></defs>
+ <g font-size="8" fill="#555">
+  <rect x="30" y="268" width="9" height="9" rx="2" fill="#f1eefc" stroke="#6a4ce2"/><text x="44" y="276">CPU</text>
+  <rect x="90" y="268" width="9" height="9" rx="2" fill="#e9f7ee" stroke="#2e9e5b"/><text x="104" y="276">memory</text>
+  <rect x="160" y="268" width="9" height="9" rx="2" fill="#eaf3fc" stroke="#257de0"/><text x="174" y="276">I/O</text>
+  <rect x="210" y="268" width="9" height="9" rx="2" fill="#fdecf1" stroke="#C51A4A"/><text x="224" y="276">ADC (digital + analog)</text>
+  <rect x="330" y="268" width="9" height="9" rx="2" fill="#fff6e5" stroke="#d28e05"/><text x="344" y="276">chip pins</text>
+ </g>
+</svg>

@@ -1,0 +1,4 @@
+.subckt rvadc_chip clk resetn gpio_out[0] gpio_out[1] gpio_out[2] gpio_out[3] gpio_out[4] gpio_out[5] gpio_out[6] gpio_out[7] VIN VCM VREF VDD VSS
+XDIG VDD VSS clk comp_clk comp_n comp_p resetn samp cm6 cm5 cm4 cm3 cm2 cm1 cm0 gpio_out[7] gpio_out[6] gpio_out[5] gpio_out[4] gpio_out[3] gpio_out[2] gpio_out[1] gpio_out[0] ng6 ng5 ng4 ng3 ng2 ng1 ng0 pg6 pg5 pg4 pg3 pg2 pg1 pg0 soc_dig
+XADC VIN VREF VCM samp comp_clk cm0 cm1 cm2 cm3 cm4 cm5 cm6 pg0 pg1 pg2 pg3 pg4 pg5 pg6 ng0 ng1 ng2 ng3 ng4 ng5 ng6 comp_p comp_n VDD VSS adc_core
+.ends
